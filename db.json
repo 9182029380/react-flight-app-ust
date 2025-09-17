@@ -1,0 +1,60 @@
+{
+  "flights": [
+    {
+      "id": 1,
+      "airline": "SharathAirline",
+      "flightNo": "SH100",
+      "from": "Delhi (DEL)",
+      "to": "Mumbai (BOM)",
+      "departure": "2025-02-15T08:30:00",
+      "arrival": "2025-02-15T10:15:00",
+      "price": 4200,
+      "seats": 120
+    },
+    {
+      "id": 2,
+      "airline": "SharathAirline", 
+      "flightNo": "SH200",
+      "from": "Bengaluru (BLR)",
+      "to": "Chennai (MAA)",
+      "departure": "2025-02-16T14:00:00",
+      "arrival": "2025-02-16T15:00:00",
+      "price": 2800,
+      "seats": 80
+    },
+    {
+      "id": 3,
+      "airline": "SharathAirline",
+      "flightNo": "SH300", 
+      "from": "Kolkata (CCU)",
+      "to": "Hyderabad (HYD)",
+      "departure": "2025-02-17T06:00:00",
+      "arrival": "2025-02-17T07:45:00",
+      "price": 3500,
+      "seats": 100
+    },
+    {
+      "id": 4,
+      "airline": "SharathAirline",
+      "flightNo": "SH400",
+      "from": "Mumbai (BOM)",
+      "to": "Goa (GOI)",
+      "departure": "2025-02-18T12:00:00",
+      "arrival": "2025-02-18T13:15:00",
+      "price": 2200,
+      "seats": 60
+    },
+    {
+      "id": 5,
+      "airline": "SharathAirline",
+      "flightNo": "SH500",
+      "from": "Ahmedabad (AMD)",
+      "to": "Pune (PNQ)",
+      "departure": "2025-02-19T09:00:00",
+      "arrival": "2025-02-19T10:10:00",
+      "price": 2600,
+      "seats": 90
+    }
+  ],
+  "bookings": []
+}
